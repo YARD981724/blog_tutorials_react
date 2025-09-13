@@ -1,0 +1,14 @@
+// 7:12 minutes
+import React from "react";
+import { Link } from "react-router-dom";
+function Nav(){
+    return(
+        <div>
+            <Link to='/'>Home</Link>
+            <br/>
+            <Link to='/about'>About</Link> <br/>
+            {/* <a href="/user">Users</a>  // it is working perfectly */}
+        </div>
+    )
+}
+export default Nav;
